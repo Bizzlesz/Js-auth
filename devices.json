@@ -16,6 +16,7 @@
     "62712f67afd68d9857b7e338"
     "2721fcef2b4c31b649072f8e"
     "3f0ae75b8f2b86deefca645e"
+    "f6a6e45a2f2e40e11f40026d"
   ],
   "note": "一行一个设备码放进 devices 数组。修改后提交，GitHub Pages 会在 1-2 分钟内更新。App 端有 24h 缓存，用户重启 App 即可重新校验。"
 }
